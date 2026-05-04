@@ -38,7 +38,7 @@
     "react-native-iphone-x-helper": "^1.2.0",
     "react-native-lightbox": "^0.8.1",
     "react-native-parsed-text": "git+https://github.com/EvanBacon/react-native-parsed-text.git",
-    "uuid": "3.3.3"
+    "uuid": "14.0.0"
   },
   "deprecated": false,
   "description": "The most complete chat UI for React Native",
